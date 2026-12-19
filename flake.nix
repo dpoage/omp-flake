@@ -21,20 +21,20 @@
           pkgs = import nixpkgs { inherit system; };
           sources = {
             "x86_64-linux" = {
-              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.2/omp-linux-x64";
-              sha256 = "sha256-eF+76UY4MdHlhI3vhMHxTVFwaYNHt/C7aJAMBj/LPBk=";
+              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.4/omp-linux-x64";
+              sha256 = "sha256-uY1eBwPv151H+f1u4SSRd6JGFHApfRx4JqjbvA4kFho=";
             };
             "aarch64-linux" = {
-              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.2/omp-linux-arm64";
-              sha256 = "sha256-cvsjchoJP+nIDJn3U0j54TYIZvlAvBK4KGpmcd/dFCI=";
+              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.4/omp-linux-arm64";
+              sha256 = "sha256-Edgit9u5DM2UfNQA+TScvWvd9iLPH48EccvAfpdEMG4=";
             };
             "x86_64-darwin" = {
-              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.2/omp-darwin-x64";
-              sha256 = "sha256-ZyKEm54Cu1koIoszcO80vN3USPqYGLgEs8ywrVtY0jo=";
+              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.4/omp-darwin-x64";
+              sha256 = "sha256-AhdT7GujBYOGbxwgJllPB3nKndyZzzqIpwXlRf0pkBQ=";
             };
             "aarch64-darwin" = {
-              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.2/omp-darwin-arm64";
-              sha256 = "sha256-YVkVCO9pjb+cbBqIhzGHqYx61h0IdLqygSzbLnyk6UM=";
+              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.4/omp-darwin-arm64";
+              sha256 = "sha256-z0ZzAAHeh5u86v371/HZFb8Jujvl31W7jI7ui0Joe8g=";
             };
           };
           srcInfo = sources.${system} or (throw "Unsupported system: ${system}");
@@ -51,7 +51,7 @@
         {
           default = pkgs.stdenv.mkDerivation {
             pname = "oh-my-pi";
-            version = "19.8.2";
+            version = "19.8.4";
 
             src = pkgs.fetchurl {
               inherit (srcInfo) url sha256;
