@@ -21,20 +21,20 @@
           pkgs = import nixpkgs { inherit system; };
           sources = {
             "x86_64-linux" = {
-              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-linux-x64";
-              sha256 = "sha256-IhKPIOrxsotpcId1SEhRIM4zBh1A74QmIvTVMnhdC04=";
+              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.16/omp-linux-x64";
+              sha256 = "sha256-mKQbkZz0eVfYtpvAi0YWuj/xJjyyxUFi2mtWLzLjWPc=";
             };
             "aarch64-linux" = {
-              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-linux-arm64";
-              sha256 = "sha256-5ROPvdU+XCohEf4EHugNOrdkqjH3kyLFw/XK+XwsyTM=";
+              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.16/omp-linux-arm64";
+              sha256 = "sha256-vmF2atPLTsn00jFXHNYPn/HZXgidKZJzerjv4Rd/5IU=";
             };
             "x86_64-darwin" = {
-              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-darwin-x64";
-              sha256 = "sha256-KdlDK7Gaq78DckdVKJQkgFe9Dah18qmBkKOIMvNLF84=";
+              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.16/omp-darwin-x64";
+              sha256 = "sha256-RnMiy/8OMTKXI1pkRZQpOG+87M6MX4Wv0f+qvywzsx0=";
             };
             "aarch64-darwin" = {
-              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.15/omp-darwin-arm64";
-              sha256 = "sha256-JIxhtbs5Rd7Sv6/zd1bby9RUUytczSFQ0MkkjF/hoZ8=";
+              url = "https://github.com/can1357/oh-my-pi/releases/download/v19.8.16/omp-darwin-arm64";
+              sha256 = "sha256-Rok0u8eqh37PSwoIB4JjEyX9F+jrDPjzCABGsj+YGy0=";
             };
           };
           srcInfo = sources.${system} or (throw "Unsupported system: ${system}");
@@ -51,7 +51,7 @@
         {
           default = pkgs.stdenv.mkDerivation {
             pname = "oh-my-pi";
-            version = "19.8.15";
+            version = "19.8.16";
 
             src = pkgs.fetchurl {
               inherit (srcInfo) url sha256;
